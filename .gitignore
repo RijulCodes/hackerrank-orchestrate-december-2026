@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Challenge transcript and submission artifacts (kept out of version control per AGENTS.md)
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+submission-stage/
+/output.csv
+
+# Generated run data (checkpoints, traces, media cache)
+code/runs/
+code/cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+backup_*/
+code.zip.old
+code/runs/*.txt
