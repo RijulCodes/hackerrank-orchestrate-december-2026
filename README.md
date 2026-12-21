@@ -3,6 +3,7 @@
 ## Achievement
 
 Ranked **#262 out of 4,459 participants** in HackerRank Orchestrate (December 2026), verified by HackerRank.
+
 ## Are the Campaigns Working?
 
 Build an agent that tells a marketing agency where to spend its clients’ remaining campaign budgets.
